@@ -1,5 +1,5 @@
-# 📉 Customer Churn Analysis & Retention Intelligence Engine
-### End-to-End Subscription Analytics, Diagnostic Modeling & Revenue-at-Risk Framework
+# 📉 Proactive Customer Churn Early-Warning & MRR Protection Engine
+### Automated Python Ingestion, Risk-Tier Scoring & $73.2K/Mo Revenue-at-Risk Isolation
 **Stack:** Python · Pandas · NumPy · Seaborn · Matplotlib · Jupyter Notebook · OpenPyXL
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -11,10 +11,12 @@
 
 ---
 
-## 📌 Executive Summary
-Subscription-based recurring revenue models depend directly on customer retention. While acquiring new customers is capital-intensive, preventing subscriber attrition directly protects monthly cash flow and enterprise valuation.
+## 📌 Executive Summary & Business ROI
+Waiting until a subscriber clicks "cancel" destroys recurring cash flow. This Python analytics pipeline shifts retention strategy from post-cancellation post-mortems to **proactive churn risk isolation and MRR protection**:
 
-This project delivers an end-to-end **Customer Churn & Retention Analytics Workflow** analyzing a multi-table relational dataset of **10,000 subscription customers, 10,000 subscription plans, and 4,647 customer-support records (3,800 unique complaining accounts)**. Implemented completely in **Python (Pandas, NumPy, Seaborn, Matplotlib)** inside Jupyter Notebook, this project bridges raw relational tables into a single customer-level master dataset (10,000 rows × 26 columns), performs diagnostic statistical exploration, audits tenure bias and leakage risks, and models **$73,267.54 in monthly recurring revenue at risk**.
+- 🚨 **Proactive Problem Detection**: Audited **10,000 subscriber accounts and 4,647 support logs**, systematically debunking false hypotheses (`0.00` correlation with support escalations) and isolating the true vulnerability cliff in early-tenure cohorts (`<12 months`) plus **2,727 High-Risk Score (70+) accounts**.
+- 🤖 **Automated Decision-Support Workflow**: Engineered a reproducible Pandas/NumPy cleaning and joining pipeline that aggregates multi-ticket support interactions without row explosion (`10,000 × 26` clean master schema) and tags vectorized `churn_flag` + `churn_risk` cohorts automatically.
+- 💰 **Measured Business ROI**: Quantified **$73,267.54 in Monthly Recurring Revenue ($879K+ Annualized MRR) exposed to the 27.27% churn rate**, giving growth teams an exact high-risk target list for Month 1–12 automated onboarding interventions.
 
 ---
 
