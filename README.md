@@ -1,7 +1,8 @@
-# 📉 Proactive Customer Churn Early-Warning & MRR Protection Engine
-### Automated Python Ingestion, Risk-Tier Scoring & $73.2K/Mo Revenue-at-Risk Isolation
-**Stack:** Python · Pandas · NumPy · Seaborn · Matplotlib · Jupyter Notebook · OpenPyXL
+# 📉 Customer Churn Analysis — Attrition & Revenue-at-Risk Diagnostics
+### Python EDA & RCA · 10,000 Customers & 3 Datasets (4,600+ Support Rows) · 27% Churn (~$73K MRR at Risk)
+**Stack:** Python · Pandas · NumPy · Seaborn · Matplotlib · EDA · RCA · Jupyter Notebook
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/churn-project.html)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data_Wrangling-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-Vectorized_Logic-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
@@ -11,12 +12,12 @@
 
 ---
 
-## 📌 Executive Summary & Business ROI
-Waiting until a subscriber clicks "cancel" destroys recurring cash flow. This Python analytics pipeline shifts retention strategy from post-cancellation post-mortems to **proactive churn risk isolation and MRR protection**:
+## 📌 Executive Summary & Business Impact
+Investigated customer attrition patterns and recurring revenue impact across **10,000 customers** by combining and cleaning **3 datasets containing 4,600+ (4,647) support records** using Pandas for customer-level analysis:
 
-- 🚨 **Proactive Problem Detection**: Audited **10,000 subscriber accounts and 4,647 support logs**, systematically debunking false hypotheses (`0.00` correlation with support escalations) and isolating the true vulnerability cliff in early-tenure cohorts (`<12 months`) plus **2,727 High-Risk Score (70+) accounts**.
-- 🤖 **Automated Decision-Support Workflow**: Engineered a reproducible Pandas/NumPy cleaning and joining pipeline that aggregates multi-ticket support interactions without row explosion (`10,000 × 26` clean master schema) and tags vectorized `churn_flag` + `churn_risk` cohorts automatically.
-- 💰 **Measured Business ROI**: Quantified **$73,267.54 in Monthly Recurring Revenue ($879K+ Annualized MRR) exposed to the 27.27% churn rate**, giving growth teams an exact high-risk target list for Month 1–12 automated onboarding interventions.
+- 🔍 **Root Cause Analysis (RCA)**: Debunked false support-escalation hypotheses (`0.00` correlation with support escalations) and isolated higher churn among **month-to-month customers during their first 12 months**, plus **2,727 High-Risk Score (70+) accounts**.
+- 🛠️ **Python Relational & Cleaning Pipeline**: Built a reproducible Pandas/NumPy ingestion and aggregation workflow that joins 3 normalized tables without row explosion (`10,000 × 26` clean master schema) and segments `tenure_group` and `churn_risk` tiers.
+- 💰 **Revenue Impact**: Identified a **27% (27.27%) churn rate (2,727 customers)** and approximately **$73K ($73,267.54) in monthly revenue at risk**, highlighting clear customer retention priorities for Month 1–12 onboarding.
 
 ---
 
@@ -215,7 +216,8 @@ customer-churn-analysis-python/
 
 ## 👨‍💼 Author & Contact
 **Ravinder Gupta**  
-*Data Analyst | Business Intelligence & Analytics Specialist*  
+*Independent Analytics Consultant | Data & BI Analyst*  
 - 📍 **Location:** Gurugram (Delhi-NCR), India  
+- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
 - 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
 - 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
